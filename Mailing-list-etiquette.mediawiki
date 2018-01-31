@@ -1,0 +1,8 @@
+A couple of thoughts
+
+*It might be helpful to have some text about the web interface.
+*It might be nice to have a hyperlink on the web interface that explains how to reply to a message.
+
+
+return [[Home]]
+
